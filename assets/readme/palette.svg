@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 244" width="900" height="244" role="img" aria-label="Color palette">
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Courier New', monospace">
+  <rect width="900" height="244" rx="10" fill="#040605"/>
+  <g transform="translate(20 20)">
+    <rect width="206" height="100" rx="6" fill="#060908" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#cfe8d9">#060908</text>
+    <text x="14" y="58" font-size="12.5" fill="#cfe8d9">--bg</text>
+    <text x="14" y="80" font-size="12" fill="#cfe8d9" opacity="0.8">page background</text>
+  </g>
+  <g transform="translate(238 20)">
+    <rect width="206" height="100" rx="6" fill="#0b110e" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#cfe8d9">#0b110e</text>
+    <text x="14" y="58" font-size="12.5" fill="#cfe8d9">--bg-raised</text>
+    <text x="14" y="80" font-size="12" fill="#cfe8d9" opacity="0.8">cards, terminal</text>
+  </g>
+  <g transform="translate(456 20)">
+    <rect width="206" height="100" rx="6" fill="#2b4636" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#cfe8d9">#2b4636</text>
+    <text x="14" y="58" font-size="12.5" fill="#cfe8d9">--line-strong</text>
+    <text x="14" y="80" font-size="12" fill="#cfe8d9" opacity="0.8">borders</text>
+  </g>
+  <g transform="translate(674 20)">
+    <rect width="206" height="100" rx="6" fill="#7f9c8a" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#060908">#7f9c8a</text>
+    <text x="14" y="58" font-size="12.5" fill="#060908">--text-dim</text>
+    <text x="14" y="80" font-size="12" fill="#060908" opacity="0.8">secondary text</text>
+  </g>
+  <g transform="translate(20 132)">
+    <rect width="206" height="100" rx="6" fill="#cfe8d9" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#060908">#cfe8d9</text>
+    <text x="14" y="58" font-size="12.5" fill="#060908">--text</text>
+    <text x="14" y="80" font-size="12" fill="#060908" opacity="0.8">body text</text>
+  </g>
+  <g transform="translate(238 132)">
+    <rect width="206" height="100" rx="6" fill="#4dff9b" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#04120a">#4dff9b</text>
+    <text x="14" y="58" font-size="12.5" fill="#04120a">--accent</text>
+    <text x="14" y="80" font-size="12" fill="#04120a" opacity="0.8">phosphor green</text>
+  </g>
+  <g transform="translate(456 132)">
+    <rect width="206" height="100" rx="6" fill="#ffb454" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#1a0f00">#ffb454</text>
+    <text x="14" y="58" font-size="12.5" fill="#1a0f00">--amber</text>
+    <text x="14" y="80" font-size="12" fill="#1a0f00" opacity="0.8">language toggle</text>
+  </g>
+  <g transform="translate(674 132)">
+    <rect width="206" height="100" rx="6" fill="#62d6ff" stroke="#2b4636" stroke-width="1.5"/>
+    <text x="14" y="34" font-size="15" font-weight="700" fill="#00141c">#62d6ff</text>
+    <text x="14" y="58" font-size="12.5" fill="#00141c">--cyan</text>
+    <text x="14" y="80" font-size="12" fill="#00141c" opacity="0.8">links, file names</text>
+  </g>
+  </g>
+</svg>
