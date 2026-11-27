@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zeyad Hegazy — Software Engineer</title>
+  <meta name="description" content="Portfolio of Zeyad Hegazy, a software engineer building scalable APIs and full-stack web apps with Laravel and Node.js.">
+  <meta name="theme-color" content="#060908">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: IBM Plex Mono (Latin) + IBM Plex Sans Arabic (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Sets js class + saved language before first paint -->
+  <script src="assets/js/boot.js"></script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" dir="ltr" data-i18n-attr="aria-label:brand.label" aria-label="Zeyad Hegazy — home">
+        <span class="brand-user">zh@dev</span><span class="brand-sep">:</span><span class="brand-path">~</span><span class="brand-sign">$</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#work" data-i18n="nav.work">Work</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" data-i18n-attr="aria-label:lang.label" aria-label="التبديل إلى العربية">
+          <span data-i18n="lang.toggle" lang="ar">عربي</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span id="menu-label">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+
+        <div class="hero-main">
+          <div class="term">
+            <div class="term-bar" dir="ltr">
+              <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="term-title">zeyad@portfolio: ~</span>
+            </div>
+
+            <div class="term-body">
+              <div class="step" data-step>
+                <p class="cmd" dir="ltr" aria-hidden="true"><span class="ps1">$</span><span class="cmd-text">whoami</span></p>
+                <div class="out">
+                  <h1 class="hero-name" id="hero-title">
+                    <span data-i18n="hero.first">Zeyad</span>
+                    <span data-i18n="hero.last">Hegazy</span>
+                  </h1>
+                </div>
+              </div>
+
+              <div class="step" data-step>
+                <p class="cmd" dir="ltr" aria-hidden="true"><span class="ps1">$</span><span class="cmd-text">cat role.txt</span></p>
+                <div class="out">
+                  <p class="hero-role" data-i18n="hero.role">Software Engineer</p>
+                  <p class="hero-stack" data-i18n="hero.stack">Backend developer · Laravel · Node.js</p>
+                </div>
+              </div>
+
+              <div class="step" data-step>
+                <p class="cmd" dir="ltr" aria-hidden="true"><span class="ps1">$</span><span class="cmd-text">cat intro.txt</span></p>
+                <div class="out">
+                  <p class="hero-intro" data-i18n="hero.intro">I build scalable APIs and full-stack web apps with Laravel and Node.js — from healthcare platforms and e-commerce to CMSs and e-learning tools.</p>
+                </div>
+              </div>
+
+              <div class="step step--idle" data-idle>
+                <p class="cmd" dir="ltr" aria-hidden="true"><span class="ps1">$</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn--primary" href="#contact" data-i18n="hero.cta.hire">Hire me</a>
+            <a class="btn" href="#projects" data-i18n="hero.cta.projects">See my projects</a>
+            <a class="btn btn--ghost" href="assets/files/Zeyad-Hegazy-CV.pdf" download data-i18n="hero.cta.cv">Download CV</a>
+          </div>
+        </div>
+
+        <figure class="portrait term">
+          <div class="term-bar" dir="ltr">
+            <span class="term-title">profile.webp</span>
+            <span class="status"><i class="dot" aria-hidden="true"></i><span data-i18n="hero.status">Open to work</span></span>
+          </div>
+          <div class="portrait-frame">
+            <img src="assets/images/profile.webp" width="1280" height="961" alt="Portrait of Zeyad Hegazy smiling at his desk" data-i18n-attr="alt:hero.portrait" fetchpriority="high" decoding="async">
+          </div>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ============ TECH TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <ul class="ticker-group">
+          <li>Laravel</li><li>PHP</li><li>Node.js</li><li>NestJS</li><li>Express.js</li><li>React</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Docker</li><li>REST APIs</li><li>Electron</li>
+        </ul>
+        <ul class="ticker-group" data-clone>
+          <li>Laravel</li><li>PHP</li><li>Node.js</li><li>NestJS</li><li>Express.js</li><li>React</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Docker</li><li>REST APIs</li><li>Electron</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="cmdline" dir="ltr" aria-hidden="true"><span class="ps1">$</span> cat about.md</p>
+          <h2 id="about-title" data-i18n="about.title">About</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="prose">
+            <p data-i18n="about.p1">I'm a full-stack developer who builds and deploys web applications with the MERN stack and with PHP and Laravel. I've worked on content management systems, e-learning platforms, reporting systems and healthcare apps.</p>
+            <p data-i18n="about.p2">Day to day I write REST APIs, design relational and document databases, and ship features with authentication, role-based access control and automated notifications.</p>
+          </div>
+
+          <dl class="stats">
+            <div class="stat">
+              <dt class="stat-label" data-i18n="about.stat.years">years in software development</dt>
+              <dd class="stat-value" dir="ltr">2+</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-label" data-i18n="about.stat.projects">projects built</dt>
+              <dd class="stat-value" dir="ltr">10</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="cmdline" dir="ltr" aria-hidden="true"><span class="ps1">$</span> git log --career</p>
+          <h2 id="work-title" data-i18n="work.title">Work</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="entry">
+            <time class="entry-date" dir="ltr">03/2025 – 03/2026</time>
+            <div class="entry-body">
+              <h3 data-i18n="work.barmagli.role">Software Engineer – Backend Developer</h3>
+              <p class="entry-company"><strong>Barmagli</strong> <span class="dim">—</span> <span class="dim" data-i18n="loc.minufiyah">Al Minufiyah</span></p>
+              <ul class="bullets">
+                <li data-i18n="work.barmagli.b1">Built and maintained home healthcare apps with PHP, Laravel and Apiato.</li>
+                <li data-i18n="work.barmagli.b2">Developed scalable APIs and backend services for the company's investment-based products.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <time class="entry-date" dir="ltr">06/2024 – 03/2025</time>
+            <div class="entry-body">
+              <h3 data-i18n="work.dotbytes.role">Laravel Developer</h3>
+              <p class="entry-company"><strong>Dotbytes</strong> <span class="dim">—</span> <span class="dim" data-i18n="loc.minufiyah">Al Minufiyah</span></p>
+              <ul class="bullets">
+                <li data-i18n="work.dotbytes.b1">Specialized in server-side development for E-Commerce solutions with PHP, Laravel, Express.js, NestJS and Node.js.</li>
+                <li data-i18n="work.dotbytes.b2">Managed MySQL, PostgreSQL and MongoDB databases for efficient data handling and seamless system integration.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <time class="entry-date" dir="ltr">04/2024 – 11/2024</time>
+            <div class="entry-body">
+              <h3 data-i18n="work.pixbyte.role">Full Stack Developer</h3>
+              <p class="entry-company"><strong>Pixbyte</strong> <span class="dim">—</span> <span class="dim" data-i18n="loc.mansoura">Mansoura</span></p>
+              <ul class="bullets">
+                <li data-i18n="work.pixbyte.b1">Built the backend API of a Node.js content management system for content management and publishing.</li>
+                <li data-i18n="work.pixbyte.b2">Designed RESTful services for CRUD operations, authentication and role-based access control for admins and authors.</li>
+                <li data-i18n="work.pixbyte.b3">Built an Electron e-learning media player with playback controls, progress tracking and full-screen viewing.</li>
+                <li data-i18n="work.pixbyte.b4">Real-time sync with the backend raised course completion rates by 40%.</li>
+                <li data-i18n="work.pixbyte.b5">Optimized performance and cut load times by 20%.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="cmdline" dir="ltr" aria-hidden="true"><span class="ps1">$</span> ls -t projects/</p>
+          <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+        </header>
+
+        <div class="projects-grid">
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>scopelock/</span><time>05/2026 – <span data-i18n="common.present">Present</span></time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>ScopeLock</h3>
+                <span class="badge badge--live" data-i18n="projects.inprogress">In progress</span>
+              </div>
+              <p class="card-desc" data-i18n="p.scopelock.desc">An AI-powered platform that helps teams define, manage and track project requirements against an agreed baseline, reducing scope creep.</p>
+              <ul class="bullets">
+                <li data-i18n="p.scopelock.b1">Built project creation and scope-definition workflows with manual input and Notion page imports.</li>
+                <li data-i18n="p.scopelock.b2">Integrated OpenRouter LLMs to extract structured requirements and generate an initial scope baseline.</li>
+                <li data-i18n="p.scopelock.b3">Added error handling and AI request fallbacks so extraction stays reliable when a model provider fails.</li>
+              </ul>
+              <ul class="tags" dir="ltr"><li>Laravel 12</li><li>PHP 8.2</li><li>JavaScript</li><li>Alpine.js</li><li>Tailwind CSS</li><li>OpenRouter AI</li><li>Notion API</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>jprr/</span><time>03/2026 – 10/2026</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>JPRR — Journal Publishing &amp; Research</h3>
+              </div>
+              <p class="card-desc" data-i18n="p.jprr.desc">A bilingual (Arabic/English) academic journal platform for managing research submissions, peer reviews and editorial workflows.</p>
+              <ul class="bullets">
+                <li data-i18n="p.jprr.b1">Developed manuscript submission, reviewer assignment, peer-review and editorial management features.</li>
+                <li data-i18n="p.jprr.b2">Implemented automated email notifications with localized Arabic templates and SMTP setup.</li>
+                <li data-i18n="p.jprr.b3">Built bilingual content management for journal pages, navigation, partners and advisory board profiles.</li>
+                <li data-i18n="p.jprr.b4">Enhanced an AI assistant with localized interfaces, better prompts, research tools and conversation history.</li>
+              </ul>
+              <ul class="tags" dir="ltr"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Blade</li><li>Bootstrap</li><li>AI integrations</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>city-run-group/</span><time>03/2026 – 06/2026</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>City Run Group</h3>
+              </div>
+              <p class="card-desc" data-i18n="p.cityrun.desc">A ride-sharing app whose backend API is built with Laravel.</p>
+              <ul class="tags" dir="ltr"><li>Laravel</li><li>RESTful API</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>sehha-connect/</span><time>2025 – 2026</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Sehha Connect</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.sehha.desc">A Saudi healthcare system built with Laravel to streamline phlebotomy services.</p>
+              <ul class="bullets">
+                <li data-i18n="p.sehha.b1">Developed scalable RESTful APIs for the admin panels and the phlebotomist mobile app.</li>
+                <li data-i18n="p.sehha.b2">Built lab admin panels for appointments, test orders, patient records and phlebotomist assignments.</li>
+                <li data-i18n="p.sehha.b3">Designed mobile backend services for scheduling, route management and sample collection.</li>
+                <li data-i18n="p.sehha.b4">Implemented secure authentication, role-based access control and lab system integration.</li>
+              </ul>
+              <ul class="tags" dir="ltr"><li>Laravel</li><li>RESTful API</li><li>RBAC</li><li>Admin panel</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>likesnew/</span><time>2025 – 2026</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Likesnew</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.likesnew.desc">A bid-based e-commerce platform built with Laravel where users place bids on products.</p>
+              <ul class="bullets">
+                <li data-i18n="p.likesnew.b1">Built RESTful APIs for auction and bidding logic, product listings and user management.</li>
+                <li data-i18n="p.likesnew.b2">Developed the admin panel front end to manage listings, monitor bids and oversee user activity.</li>
+                <li data-i18n="p.likesnew.b3">Implemented secure authentication, role-based access control and real-time bid tracking.</li>
+              </ul>
+              <ul class="tags" dir="ltr"><li>Laravel</li><li>RESTful API</li><li>RBAC</li><li>Admin panel</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>mives/</span><time>04/2025 – 05/2025</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Mives</h3>
+              </div>
+              <p class="card-desc" data-i18n="p.mives.desc">An Electron desktop media player app for delivering high school lectures.</p>
+              <ul class="tags" dir="ltr"><li>Electron</li><li>Desktop app</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>womenpreneur-tour/</span><time>09/2024 – 11/2024</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Womenpreneur Tour</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.womenpreneur.desc">A React-based platform that showcases tours and events organized by women-led businesses, with an intuitive UI for exploring events, workshops and tours.</p>
+              <ul class="tags" dir="ltr"><li>React</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>hamata/</span><time>09/2024 – 12/2024</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Hamata</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.hamata.desc">A professional website for a social media management company, highlighting its social media strategies, custom development solutions and brand growth work.</p>
+              <ul class="tags" dir="ltr"><li>Website</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>alkhaldi/</span><time>04/2024 – 06/2024</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Alkhaldi</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.alkhaldi.desc">A Node/Express CMS for managing blog posts and author profiles, with CRUD operations, authentication, role-based access control and dynamic landing page content.</p>
+              <ul class="tags" dir="ltr"><li>Node.js</li><li>Express.js</li><li>RBAC</li></ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-bar" dir="ltr"><span>saltus-integrated/</span><time>10/2023 – 11/2023</time></div>
+            <div class="card-body">
+              <div class="card-title">
+                <h3>Saltus Integrated</h3>
+                <span class="badge" data-i18n="projects.private">Private repo</span>
+              </div>
+              <p class="card-desc" data-i18n="p.saltus.desc">A static React.js website with responsive design for an optimal experience across devices.</p>
+              <ul class="tags" dir="ltr"><li>React.js</li><li>Responsive design</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="cmdline" dir="ltr" aria-hidden="true"><span class="ps1">$</span> tree skills/</p>
+          <h2 id="skills-title" data-i18n="skills.title">Skills</h2>
+        </header>
+
+        <div class="skills-grid">
+          <section class="skill-group" aria-labelledby="sk-1">
+            <h3 id="sk-1" data-i18n="skills.g1">Languages and frameworks</h3>
+            <ul class="chips" dir="ltr"><li>JavaScript (ES6+)</li><li>PHP</li><li>Laravel</li><li>Apiato</li><li>Node.js</li><li>Express.js</li><li>NestJS</li><li>React.js</li><li>Redux</li></ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sk-2">
+            <h3 id="sk-2" data-i18n="skills.g2">Databases</h3>
+            <ul class="chips" dir="ltr"><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Mongoose</li></ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sk-3">
+            <h3 id="sk-3" data-i18n="skills.g3">Markup and styling</h3>
+            <ul class="chips" dir="ltr"><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap</li><li>SASS/SCSS</li><li>Blade</li><li>Alpine.js</li></ul>
+          </section>
+
+          <section class="skill-group" aria-labelledby="sk-4">
+            <h3 id="sk-4" data-i18n="skills.g4">APIs, tools and deployment</h3>
+            <ul class="chips" dir="ltr"><li>REST APIs</li><li>JWT</li><li>Git</li><li>Docker</li><li>AWS</li><li>Heroku</li><li>cPanel</li></ul>
+          </section>
+
+          <section class="skill-group skill-group--wide" aria-labelledby="sk-5">
+            <h3 id="sk-5" data-i18n="skills.g5">Soft skills</h3>
+            <ul class="chips">
+              <li data-i18n="soft.problem">Problem-solving</li>
+              <li data-i18n="soft.team">Team collaboration</li>
+              <li data-i18n="soft.time">Time management</li>
+              <li data-i18n="soft.comm">Communication</li>
+              <li data-i18n="soft.learning">Continuous learning</li>
+              <li data-i18n="soft.motivation">Self-motivation</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="cmdline" dir="ltr" aria-hidden="true"><span class="ps1">$</span> ./contact.sh</p>
+          <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        </header>
+
+        <p class="contact-lead" data-i18n="contact.lead">I'm open to new roles and projects. Email is the fastest way to reach me.</p>
+
+        <div class="term contact-term">
+          <div class="term-bar" dir="ltr">
+            <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title">contact.sh</span>
+          </div>
+          <dl class="contact-list">
+            <div class="contact-row">
+              <dt data-i18n="contact.email">Email</dt>
+              <dd>
+                <a class="link" href="mailto:zhegazy409@gmail.com" dir="ltr">zhegazy409@gmail.com</a>
+                <button class="copy-btn" type="button" data-copy="zhegazy409@gmail.com" data-i18n="contact.copy" aria-live="polite">Copy</button>
+              </dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.phone">Phone</dt>
+              <dd><a class="link" href="tel:+201020903723" dir="ltr">+20 10 2090 3723</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt data-i18n="contact.location">Location</dt>
+              <dd data-i18n="loc.cairo">Cairo, Egypt</dd>
+            </div>
+            <div class="contact-row">
+              <dt>LinkedIn</dt>
+              <dd><a class="link" href="https://www.linkedin.com/in/zeyad-hegazy/" target="_blank" rel="noopener noreferrer" dir="ltr">zeyad-hegazy</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>GitHub</dt>
+              <dd><a class="link" href="https://github.com/zeyad-heegazy" target="_blank" rel="noopener noreferrer" dir="ltr">zeyad-heegazy</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <span data-i18n="footer.name">Zeyad Ayman Hegazy</span></p>
+      <a class="footer-top" href="#top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Scripts (plain, non-module so the site also works from file://) -->
+  <script src="assets/js/i18n/en.js"></script>
+  <script src="assets/js/i18n/ar.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* ==========================================================================
+   variables.css — design tokens. Change the look of the whole site here.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #060908;
+  --bg-raised: #0b110e;
+  --bg-sunken: #040605;
+
+  /* Lines */
+  --line: #1b2a21;
+  --line-strong: #2b4636;
+
+  /* Text */
+  --text: #cfe8d9;
+  --text-dim: #7f9c8a;
+
+  /* Accents */
+  --accent: #4dff9b;
+  --accent-dim: rgba(77, 255, 155, 0.1);
+  --accent-glow: rgba(77, 255, 155, 0.35);
+  --amber: #ffb454;
+  --cyan: #62d6ff;
+
+  /* Type */
+  --font-mono: "IBM Plex Mono", "IBM Plex Sans Arabic", ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: clamp(1.25rem, 1rem + 1vw, 1.7rem);
+  --fs-xl: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem);
+  --fs-hero: clamp(2.75rem, 1rem + 8vw, 4.5rem);
+
+  /* Layout */
+  --container: 72rem;
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --header-h: 3.5rem;
+  --radius: 3px;
+}
